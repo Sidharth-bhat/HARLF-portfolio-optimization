@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Data (never upload large data)
+data/raw/
+data/processed/
+
+# Models / Checkpoints
+models/**/*.pth
+models/**/*.pt
+models/**/*.ckpt
+experiments/checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
