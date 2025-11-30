@@ -1,16 +1,18 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Virtual environment
+# Virtual environments
 venv/
 .env/
 .venv/
 
-# Data (never upload large data)
+# Data (do not push large datasets)
 data/raw/
 data/processed/
 
@@ -19,6 +21,9 @@ models/**/*.pth
 models/**/*.pt
 models/**/*.ckpt
 experiments/checkpoints/
+
+# Logs / results (optional – keep only small examples)
+*.log
 
 # OS files
 .DS_Store
